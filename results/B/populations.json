@@ -1,0 +1,29 @@
+{
+  "remaining": {
+    "rows": 458988,
+    "events": 45197,
+    "missing": 9238,
+    "conflict": 0
+  },
+  "overlap": 0,
+  "T": {
+    "rows": 2546015,
+    "events": 219525,
+    "missing": 0,
+    "conflict": 0
+  },
+  "small_test": {
+    "rows": 130733,
+    "events": 9432,
+    "missing": 0,
+    "conflict": 0
+  },
+  "T_used": {
+    "orgs": 924,
+    "events": 219525
+  },
+  "S_used": {
+    "orgs": 234,
+    "events": 8428
+  }
+}

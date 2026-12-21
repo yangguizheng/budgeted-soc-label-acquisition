@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or aggregate benchmark results, please cite this work."
+title: "Budgeted Label Acquisition for Multi-Tenant Security Incident Triage: Temporal Recency, Within-Title Selection, and Cumulative Quota Allocation"
+type: software
+authors:
+  - family-names: Tan
+    given-names: Kejiu
+    orcid: "https://orcid.org/0009-0004-3140-8452"
+    affiliation: "Center for Modern Educational Technology, Hechi University, Yizhou, Guangxi 546300, China"
+  - family-names: Luo
+    given-names: Chengdong
+    orcid: "https://orcid.org/0009-0002-7519-886X"
+    affiliation: "Center for Modern Educational Technology, Hechi University, Yizhou, Guangxi 546300, China"
+  - family-names: Yang
+    given-names: Guizheng
+    orcid: "https://orcid.org/0009-0006-6585-7015"
+    email: "ygz@hcnu.edu.cn"
+    affiliation: "Center for Modern Educational Technology, Hechi University, Yizhou, Guangxi 546300, China"
+  - family-names: Wang
+    given-names: Caixia
+    orcid: "https://orcid.org/0009-0001-0114-1572"
+    affiliation: "Center for Modern Educational Technology, Hechi University, Yizhou, Guangxi 546300, China"
+  - family-names: Zhou
+    given-names: Jingsong
+    orcid: "https://orcid.org/0009-0001-8501-4959"
+    affiliation: "Center for Modern Educational Technology, Hechi University, Yizhou, Guangxi 546300, China"
+license: MIT
+keywords:
+  - security operations center
+  - incident triage
+  - tenant onboarding
+  - budgeted label acquisition
+  - active learning
+  - concept drift

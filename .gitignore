@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+outputs/
+cache/
+catboost_info/
+data/
+logs/
+*.parquet
+*.npz
+*.pkl
+*.joblib
+*.txt
+!requirements.txt
